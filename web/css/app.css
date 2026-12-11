@@ -1,0 +1,72 @@
+html { background: var(--bg); }
+body { font-family: 'Nunito Sans', system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.mono, .num { font-family: 'PT Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+.tile { background: var(--card); border: var(--bw) solid var(--tile-stroke); border-radius: var(--r-tile);
+  box-shadow: var(--sh-x) var(--sh-y) var(--sh-blur) var(--shadow); }
+.tile-hero { background: var(--hero); color: var(--on-hero); }
+.tile-moment { background: var(--moment); }
+.raised { background: var(--raised); }
+.hairline { border-color: var(--line); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border-radius: var(--r-ctrl); font-weight: 700; font-size: 14px; background: var(--raised); color: var(--ink);
+  border: 1px solid var(--line); cursor: pointer; transition: background-color .15s, opacity .15s, transform .1s; }
+.btn:hover { opacity: .9; }
+.btn:active { transform: scale(.98); }
+.btn-primary { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.btn-danger { color: var(--negative); }
+.btn-icon { width: 44px; padding: 0; }
+
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border-radius: var(--r-ctrl);
+  background: var(--control); color: var(--ink); font-weight: 600; font-size: 13px; white-space: nowrap; cursor: pointer;
+  border: 1px solid transparent; transition: background-color .15s; }
+.tile .chip { background: var(--raised); }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+
+.seg { display: flex; gap: 4px; padding: 4px; border-radius: var(--r-ctrl); background: var(--control); }
+.seg button { flex: 1; min-height: 36px; border-radius: calc(var(--r-ctrl) - 3px); font-size: 13px; font-weight: 600; color: var(--text-2); }
+.seg button[aria-pressed="true"] { background: var(--selected); color: var(--ink); font-weight: 700; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+.input { width: 100%; min-height: 44px; padding: 0 12px; border-radius: var(--r-ctrl); background: var(--raised);
+  color: var(--ink); border: 1px solid var(--line); font-size: 15px; }
+.input::placeholder { color: var(--text-2); }
+select.input { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--text-2) 50%), linear-gradient(135deg, var(--text-2) 50%, transparent 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 32px; }
+label.lbl { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.switch { width: 44px; height: 26px; border-radius: 13px; padding: 3px; display: flex; background: var(--line); flex-shrink: 0; transition: background-color .15s; }
+.switch span { width: 20px; height: 20px; border-radius: 50%; background: var(--raised); transition: transform .15s; }
+.switch[aria-checked="true"] { background: var(--accent); }
+.switch[aria-checked="true"] span { transform: translateX(18px); background: var(--on-accent); }
+
+.track { height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
+.tile .track { background: var(--raised); }
+.track > div { height: 100%; border-radius: 3px; background: var(--chart-main); }
+
+/* Struk: kertas thermal dengan tepi sobek */
+.struk { position: relative; background: var(--paper); color: var(--paper-ink); font-family: 'PT Mono', monospace;
+  font-variant-numeric: tabular-nums; border-radius: 6px 6px 0 0; margin-bottom: 8px; }
+.struk::after { content: ''; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px;
+  background: conic-gradient(from -45deg at bottom, var(--paper) 90deg, transparent 0) 0 0 / 12px 100%; }
+.struk .soft { color: var(--paper-ink-2); }
+.struk hr { border: 0; border-top: 1px dashed var(--line); }
+
+.bar { border-radius: 4px 4px 0 0; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+
+.scroll-x { overflow-x: auto; scrollbar-width: none; }
+.scroll-x::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; inset: 0 auto auto 0; width: 100%; }
+  .no-print { display: none !important; }
+}
+#modal .chip { background: var(--card); }
+#modal .chip[aria-pressed="true"] { background: var(--accent); }

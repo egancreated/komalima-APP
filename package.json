@@ -1,0 +1,12 @@
+{
+  "name": "komalima",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i tailwind.input.css -o web/css/tailwind.css --minify",
+    "test": "node web/tests/store.test.js",
+    "start": "python3 -m http.server 8767 --directory web"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,72 @@
+/* Komalima · Terang */
+:root {
+  --bg: #F5F7F8;
+  --card: #E2E8EB;
+  --raised: #FFFFFF;
+  --control: #F5F7F8;
+  --line: #BFC8CD;
+  --tile-stroke: rgba(191, 200, 205, 0.00);
+  --muted: #9BA7AD;
+  --text-2: #677379;
+  --ink: #2E3A40;
+  --hero: #677379;
+  --on-hero: #FFFFFF;
+  --on-hero-2: rgba(255, 255, 255, 0.85);
+  --hero-line: rgba(255, 255, 255, 0.20);
+  --moment: #BFC8CD;
+  --paper: #FFFFFF;
+  --paper-ink: #2E3A40;
+  --paper-ink-2: #677379;
+  --accent: #2E3A40;
+  --on-accent: #FFFFFF;
+  --chart-main: #677379;
+  --chart-sub: #BFC8CD;
+  --positive: #3F7D62;
+  --negative: #A84F3C;
+  --warning: #94671F;
+  --shadow: rgba(46, 58, 64, 0.07);
+  --r-tile: 20px;
+  --r-ctrl: 12px;
+  --sh-x: 0px;
+  --sh-y: 8px;
+  --sh-blur: 24px;
+  --bw: 1px;
+  --selected: #FFFFFF;
+  --track: #F5F7F8;
+}
+/* Komalima · Gelap */
+[data-komalima="Gelap"] {
+  --bg: #0F1316;
+  --card: #1A2024;
+  --raised: #232B30;
+  --control: #2A3338;
+  --line: #2F393F;
+  --tile-stroke: #2F393F;
+  --muted: #5F6C73;
+  --text-2: #9BA7AD;
+  --ink: #E8EDEF;
+  --hero: #E2E8EB;
+  --on-hero: #0F1316;
+  --on-hero-2: #2E3A40;
+  --hero-line: rgba(15, 19, 22, 0.15);
+  --moment: #2A3338;
+  --paper: #F5F7F8;
+  --paper-ink: #0F1316;
+  --paper-ink-2: #4A555B;
+  --accent: #E8EDEF;
+  --on-accent: #0F1316;
+  --chart-main: #9BA7AD;
+  --chart-sub: #3A464C;
+  --positive: #7CC7A2;
+  --negative: #F08A73;
+  --warning: #E0B062;
+  --shadow: rgba(0, 0, 0, 0.00);
+  --r-tile: 20px;
+  --r-ctrl: 12px;
+  --sh-x: 0px;
+  --sh-y: 0px;
+  --sh-blur: 0px;
+  --bw: 1px;
+  --selected: #2A3338;
+  --track: #2A3338;
+}
